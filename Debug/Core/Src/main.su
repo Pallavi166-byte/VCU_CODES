@@ -1,0 +1,8 @@
+../Core/Src/main.c:117:5:main	24	static
+../Core/Src/main.c:262:6:SystemClock_Config	88	static
+../Core/Src/main.c:309:13:MX_ADC1_Init	56	static
+../Core/Src/main.c:377:13:MX_UART4_Init	8	static
+../Core/Src/main.c:425:13:MX_UART5_Init	8	static
+../Core/Src/main.c:473:13:MX_GPIO_Init	32	static
+../Core/Src/main.c:492:7:computePID	24	static
+../Core/Src/main.c:522:6:Error_Handler	4	static,ignoring_inline_asm
